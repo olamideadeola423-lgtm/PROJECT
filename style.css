@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Overpass", sans-serif;
+  font-size: 15px;
+  background-color: hsl(216, 12%, 8%);
+  color: hsl(217, 12%, 63%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 16px;
+}
+
+.hidden {
+  display: none;
+}
+.card {
+  background-color: hsl(213, 19%, 18%);
+  max-width: 412px;
+  width: 100%;
+  padding: 32px;
+  border-radius: 24px;
+}
+
+.card-title {
+  color: hsl(0, 100%, 100%);
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.card-text {
+  line-height: 1.6;
+}
+
+.star-icon {
+  background-color: hsl(213, 19%, 24%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.rating-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.rating-btn {
+  background-color: hsl(213, 19%, 24%);
+  color: hsl(217, 12%, 63%);
+  font-family: "Overpass", sans-serif;
+  font-size: 15px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.rating-btn.selected{
+  background-color: hsl(25, 97%, 53%);
+  color: white;
+}
+
+.rating-btn:hover {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(0, 100%, 100%);
+}
+
+.rating-btn:focus-visible {
+  background-color: hsl(217, 12%, 63%);
+  color: hsl(0, 100%, 100%);
+}
+
+.submit-btn {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(0, 100%, 100%);
+  font-family: "Overpass", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  width: 100%;
+  border: none;
+  border-radius: 24px;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.submit-btn:hover,
+.submit-btn:focus-visible {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(25, 97%, 53%);
+}
+
+.thanks-card {
+  text-align: center;
+}
+
+.thanks-image {
+  margin: 0 auto 24px;
+}
+
+.selected-rating {
+  background-color: hsl(213, 19%, 24%);
+  color: hsl(25, 97%, 53%);
+  display: inline-block;
+  border-radius: 24px;
+  padding: 6px 20px;
+  margin-bottom: 28px;
+}
